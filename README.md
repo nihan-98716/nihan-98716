@@ -31,7 +31,7 @@
       <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nihan-98716&layout=compact&langs_count=6&bg_color=070A10&title_color=F8FAFC&text_color=94A3B8&border_color=1E293B&border_radius=12" width="100%" alt="Top Languages" />
     </td>
     <td width="62%" align="center" valign="middle">
-      <img src="https://github-readme-activity-graph.vercel.app/graph?username=nihan-98716&bg_color=070A10&color=64748B&line=38BDF8&point=F8FAFC&area=true&hide_border=false&border_color=1E293B&radius=12" width="100%" alt="Contribution Activity Graph" />
+      <img src="https://ghchart.rshah.org/38BDF8/nihan-98716" width="100%" alt="Contribution Graph" />
     </td>
   </tr>
 </table>
