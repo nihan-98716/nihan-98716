@@ -9,7 +9,7 @@
 <table>
   <tr>
     <td width="50%" align="center">
-      <img src="https://github-readme-stats.vercel.app/api?username=nihan-98716&show_icons=true&bg_color=070A10&title_color=F8FAFC&icon_color=38BDF8&text_color=94A3B8&border_color=1E293B&border_radius=12" width="100%" alt="GitHub Stats" />
+      <img src="https://github-readme-stats.vercel.app/api?username=nihan-98716&show_icons=true&custom_title=GitHub%20Stats&bg_color=070A10&title_color=F8FAFC&icon_color=38BDF8&text_color=94A3B8&border_color=1E293B&border_radius=12" width="100%" alt="GitHub Stats" />
     </td>
     <td width="50%" align="center">
       <img src="https://github-readme-streak-stats.herokuapp.com/?user=nihan-98716&background=070A10&border=1E293B&border_radius=12&ring=38BDF8&fire=38BDF8&currStreakLabel=818CF8&sideLabels=94A3B8&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=64748B" width="100%" alt="GitHub Streak" />
